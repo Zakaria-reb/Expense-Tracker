@@ -1,4 +1,5 @@
 ﻿# Expense Tracker
+<img width="1919" height="944" alt="Image" src="https://github.com/user-attachments/assets/e092d8e4-d5da-4d62-999d-62c56fe0a0b8" />
 
 Expense Tracker est une application web ASP.NET Core MVC pour la gestion des dépenses personnelles et professionnelles.
 
